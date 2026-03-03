@@ -5,3 +5,4 @@ a test repository to learn git
 
 - practice git
 - have fun :D
+- eat lunch
